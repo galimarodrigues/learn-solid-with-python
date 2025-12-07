@@ -1,0 +1,48 @@
+# Byte-compiled / cache / virtual envs
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+.eggs/
+*.egg
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs (PyCharm, etc)
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+
+# Test & coverage
+htmlcov/
+.tox/
+.coverage
+.cache
+pytest_cache/
+
+# Distribution / packaging
+build/
+dist/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+*.swp
+*.swo
+
+
